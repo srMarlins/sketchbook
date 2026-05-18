@@ -24,7 +24,7 @@ sqldelight = "2.3.2"
 hikaricp = "7.0.2"
 
 # Networking
-ktor = "3.4.3"
+ktor = "3.5.0"
 
 # Firebase (gitlive Kotlin Multiplatform wrapper). Pinned because gitlive's "alpha"
 # means minor bumps can break common APIs; emulator integration test catches drift
