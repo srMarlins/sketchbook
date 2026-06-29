@@ -1,11 +1,11 @@
 [versions]
 # Toolchain
-kotlin = "2.3.21"
+kotlin = "2.4.0"
 gradle = "9.0.0"
 jvm-toolchain = "21"
 
 # UI
-compose = "1.11.0-rc01"
+compose = "1.12.0-beta01"
 material3-adaptive = "1.2.0"
 nav3 = "1.0.0-alpha06"
 
@@ -33,7 +33,7 @@ gitlive-firebase = "2.4.0"
 
 # Coroutines / IO / serialization
 coroutines = "1.11.0"
-kotlinx-io = "0.9.0"
+kotlinx-io = "0.9.1"
 kotlinx-serialization = "1.11.0"
 kotlinx-datetime = "0.8.0"
 
